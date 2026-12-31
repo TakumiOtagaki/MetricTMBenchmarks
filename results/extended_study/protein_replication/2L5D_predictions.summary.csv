@@ -1,0 +1,2 @@
+models,geometries,exact_congruent_pairs,distinct_geometry_pairs,sites,seed_pairs,tm_fixed_survivors,tm_dense_exclusions,tm_sse_exclusions,tm_affine_exclusions,tm_contenders,rmsd_fixed_survivors,rmsd_contenders,seed_and_screen_seconds,final_seconds
+153,152,1,11476,134,32,8,5,2,0,1,8,1,0.27891398314386606,0.04723355686292052

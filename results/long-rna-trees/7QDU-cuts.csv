@@ -1,0 +1,4 @@
+target,scored_sites,models,tau_percent,pairs,excluded,groups,singleton_groups,largest,within_pairs,pivot_accepted,pivot_accepted_within
+7QDU,552,152,60,11476,4198,60,31,14,319,39,25
+7QDU,552,152,70,11476,10003,87,55,10,148,25,12
+7QDU,552,152,80,11476,10714,123,103,5,42,8,6

@@ -1,0 +1,3 @@
+metric,i,j,model_i,model_j,lower_num,lower_den,upper_num,upper_den,possible_optimum,qx,qy,qz,qw,tx,ty,tz
+TM,92,104,RNA3D_decoys/level3/esmfold2/1RGO_complex_ESM_2_15_25.cif#model=1,RNA3D_decoys/level3/esmfold2/1RGO_complex_ESM_2_5_25.cif#model=1,69808928751817,70000000000000,88899371357537062873,89140335982611005440,1,-4266704,84440263,-48551899,22233991,-679210,-2540727,-486495
+RMSD_squared_Angstrom2,92,104,RNA3D_decoys/level3/esmfold2/1RGO_complex_ESM_2_15_25.cif#model=1,RNA3D_decoys/level3/esmfold2/1RGO_complex_ESM_2_5_25.cif#model=1,1632591397441,70000000000000,1632681122717,70000000000000,1,-4266256,84440394,-48551421,22234621,-679225,-2540667,-486711

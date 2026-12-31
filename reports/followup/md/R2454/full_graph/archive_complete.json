@@ -1,0 +1,43 @@
+{
+  "negative": 40894423,
+  "open": 0,
+  "positive": 7067,
+  "sha256": "f5b7065b9486bef38b76e4b103cc9a9267d13ef9180b6334b4217e9d75a15f63",
+  "stages": [
+    [
+      "weight_curvature_R2454_deep_all.csv",
+      50385,
+      "",
+      48959,
+      0
+    ],
+    [
+      "weight_curvature_R2454_deep4096.csv",
+      301,
+      "",
+      289,
+      0
+    ],
+    [
+      "weight_curvature_R2454_last11.csv",
+      11,
+      "",
+      5,
+      0
+    ],
+    [
+      "required_rigid.csv",
+      1130,
+      "",
+      1130,
+      0
+    ],
+    [
+      "last_exact_stationary.csv",
+      2,
+      "",
+      2,
+      0
+    ]
+  ]
+}

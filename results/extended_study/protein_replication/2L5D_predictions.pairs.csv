@@ -1,0 +1,3 @@
+metric,i,j,model_i,model_j,lower_num,lower_den,upper_num,upper_den,possible_optimum,qx,qy,qz,qw,tx,ty,tz
+TM,61,76,RNA3D_decoys/level3/chai/2L5D_complex/2L5D_complex_chai_3_150_1_0.cif#model=1,RNA3D_decoys/level3/chai/2L5D_complex/2L5D_complex_chai_5_150_1_0.cif#model=1,133609361174721,134000000000000,647377994983397906431,649252988600346214400,1,249083,-1591497,-2423907,99957640,50248,-32672,48982
+RMSD_squared_Angstrom2,61,76,RNA3D_decoys/level3/chai/2L5D_complex/2L5D_complex_chai_3_150_1_0.cif#model=1,RNA3D_decoys/level3/chai/2L5D_complex/2L5D_complex_chai_5_150_1_0.cif#model=1,7342707126049,134000000000000,3671470072167,67000000000000,1,243490,-1595641,-2425305,99957554,48499,-32207,49082

@@ -1,0 +1,15 @@
+{
+  "negative": 40754566,
+  "open": 139857,
+  "positive": 7067,
+  "sha256": "efe68a5aaa07bc9d55a81fb95cc655692ce887a53e3738653486b53eed99ba04",
+  "stages": [
+    [
+      "rotation_fast.npz",
+      448240,
+      308383,
+      308383,
+      0
+    ]
+  ]
+}

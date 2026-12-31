@@ -1,0 +1,37 @@
+tau,true_qualifying,method,attained,missed
+0.8,7067,USalign forward,5415,1652
+0.8,7067,USalign reverse,5415,1652
+0.8,7067,Kabsch,4072,2995
+0.8,7067,Kabsch + 1,6282,785
+0.8,7067,Kabsch + 10,7067,0
+0.8,7067,USalign forward + 1,6887,180
+0.8,7067,USalign forward + 10,7067,0
+0.8,7067,USalign reverse + 1,6887,180
+0.8,7067,USalign reverse + 10,7067,0
+0.8,7067,USalign reported forward,5416,1651
+0.8,7067,USalign reported reverse,5416,1651
+0.8,7067,best of both USalign output poses,5415,1652
+0.9,4,USalign forward,2,2
+0.9,4,USalign reverse,2,2
+0.9,4,Kabsch,2,2
+0.9,4,Kabsch + 1,4,0
+0.9,4,Kabsch + 10,4,0
+0.9,4,USalign forward + 1,4,0
+0.9,4,USalign forward + 10,4,0
+0.9,4,USalign reverse + 1,4,0
+0.9,4,USalign reverse + 10,4,0
+0.9,4,USalign reported forward,2,2
+0.9,4,USalign reported reverse,2,2
+0.9,4,best of both USalign output poses,2,2
+0.91,1,USalign forward,1,0
+0.91,1,USalign reverse,1,0
+0.91,1,Kabsch,1,0
+0.91,1,Kabsch + 1,1,0
+0.91,1,Kabsch + 10,1,0
+0.91,1,USalign forward + 1,1,0
+0.91,1,USalign forward + 10,1,0
+0.91,1,USalign reverse + 1,1,0
+0.91,1,USalign reverse + 10,1,0
+0.91,1,USalign reported forward,1,0
+0.91,1,USalign reported reverse,1,0
+0.91,1,best of both USalign output poses,1,0

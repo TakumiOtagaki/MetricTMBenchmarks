@@ -1,0 +1,56 @@
+{
+  "models": 9045,
+  "pairs": 40901490,
+  "different_labels": 0,
+  "sha256": "f5b7065b9486bef38b76e4b103cc9a9267d13ef9180b6334b4217e9d75a15f63",
+  "stages_negative_open_positive": [
+    [
+      "integer internal lengths and fractional matching",
+      40446012,
+      455478,
+      0
+    ],
+    [
+      "known rigid or fractional exclusions in the 1000-model pool",
+      40451920,
+      449570,
+      0
+    ],
+    [
+      "direct rational feasible poses on original decimals",
+      40451920,
+      442503,
+      7067
+    ],
+    [
+      "replayed directed displacements fast",
+      40754578,
+      139845,
+      7067
+    ],
+    [
+      "replayed directed displacements deep",
+      40844038,
+      50385,
+      7067
+    ],
+    [
+      "score-space certificates from microangstrom enclosures",
+      40893291,
+      1132,
+      7067
+    ],
+    [
+      "source-replayed translation and rotation covers",
+      40894421,
+      2,
+      7067
+    ],
+    [
+      "exact source-grid Taylor test in reverse orientation",
+      40894423,
+      0,
+      7067
+    ]
+  ]
+}

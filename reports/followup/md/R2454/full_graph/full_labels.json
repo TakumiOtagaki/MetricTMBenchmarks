@@ -1,0 +1,20 @@
+{
+  "models": 9045,
+  "pairs": 40901490,
+  "archive_sha256": "aaa9296918ccf7f04dc289367f0020d7f1c72cb2c9fc472b610bc2ef94f59685",
+  "initial_certified_neg_open_pos": [
+    40440212,
+    454211,
+    7067
+  ],
+  "sample_unknowns_resolved": 5971,
+  "certified_negative": 40446183,
+  "open": 448240,
+  "certified_positive": 7067,
+  "final_sha256": "8ee1f22ac71b4776f9a869ab1ce36b06a9459e53fa5066fa94a8026a9f470fe0",
+  "cascade_seconds": 201.27586093405262,
+  "source_cache_load_and_output_seconds": 0.6012284909375012,
+  "feature_seconds": 1.0739699401892722,
+  "kabsch_pairs": 457249,
+  "reweight_pairs": 457171
+}

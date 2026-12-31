@@ -1,0 +1,18 @@
+{
+  "input_pairs": 7067,
+  "binary_sha256": "851f36f1c696eae65fa05ec3559b8f8c8efec37be09b6bf8100b07839a781d8a",
+  "command": "-TMscore 1 -mol RNA -m matrix",
+  "aligned_length": 22,
+  "scale_angstrom": 0.6,
+  "processes": 14134,
+  "printed_minus_pose_max_abs": 4.997630000058706e-06,
+  "reported_equal_080_5dec": [
+    1,
+    1
+  ],
+  "source_prepare_s": 2.6489497972652316,
+  "both_directions_with_process_and_parse_s": 386.3926768647507,
+  "child_cpu_s": 56.316745000000004,
+  "total_parent_cpu_s": 37.398157324,
+  "total_wall_s": 397.67536462284625
+}

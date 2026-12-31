@@ -1,0 +1,2 @@
+pool,cutoff,all_pairs,initial_positive,initial_negative,resolved_negative,open,prep_and_initial_CPU_seconds,cover_CPU_seconds,total_CPU_seconds,wall_seconds
+1AUD_predictions,80,11628,11628,0,0,0,2.8538088779999997,3.0049999999448573e-06,2.8538118829999997,17.26554768299684

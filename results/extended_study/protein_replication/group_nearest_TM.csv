@@ -1,0 +1,2 @@
+target,group_cutoff,chosen_geometries,deposited_conformers,pair_count,attained_lower,prediction,deposited_model,tested_upper,excluded_at_upper,open_at_upper
+2L5D,80,90,20,1800,0.784196660015,103,16,157/200,1800,0

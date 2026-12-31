@@ -1,0 +1,17 @@
+{
+  "snapshot_digest": "e5acaf5d2e6cdd4f867f572eac1acf60538bf37bfefd925affb1c9b74a127a97",
+  "snapshot_open": 42961,
+  "eight_cliques": 609,
+  "fresh_negative_edges": 65,
+  "seven_member_simultaneous_witness": [
+    487,
+    3492,
+    4724,
+    5669,
+    7514,
+    7931,
+    8057
+  ],
+  "maximum_compatible_group_size": 7,
+  "independent_enumeration_and_checks_cpu_s": 0.791144104
+}

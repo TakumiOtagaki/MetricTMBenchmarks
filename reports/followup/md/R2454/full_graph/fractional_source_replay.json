@@ -1,0 +1,24 @@
+{
+  "pairs": 40901490,
+  "all_source_negatives": 40446012,
+  "original_post_sample_negatives": 40446183,
+  "original_post_sample_negatives_supported": 40440275,
+  "exceptions_with_prior_sample_rigid_or_other_proof": 5908,
+  "outside_sample_exceptions": 0,
+  "additional_exclusions_among_original_open": 5737,
+  "retained": 455478,
+  "stage_counts": [
+    455478,
+    24092350,
+    12811494,
+    1845093,
+    1696979,
+    96
+  ],
+  "all_known_positive_controls": 7067,
+  "retained_sha256": "5ff71f42f0c14a6f1bd67a9a64ee4800ba0b803292edcb91c23b9ed00c9b3c0a",
+  "source_lengths_sha256": "33a4a188434cc14042482eedd25782da692c62a2bb2d33049c8a28c9691f3465",
+  "distances_setup_cpu_s": 1.305546369,
+  "passed_or_rejected_cpu_s": 54.867506081,
+  "wall_s": 110.45364565076306
+}

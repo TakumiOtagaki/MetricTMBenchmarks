@@ -1,0 +1,3 @@
+metric,i,j,model_i,model_j,lower_num,lower_den,upper_num,upper_den,possible_optimum,qx,qy,qz,qw,tx,ty,tz
+TM,4,9,RNA3D_decoys/level3/native/1AUD.cif#model=5,RNA3D_decoys/level3/native/1AUD.cif#model=10,97624938387823,101000000000000,1385370387013059653777,1429058236486085771264,1,74743,-141953,490785,99998667,43711,190770,78121
+RMSD_squared_Angstrom2,4,9,RNA3D_decoys/level3/native/1AUD.cif#model=5,RNA3D_decoys/level3/native/1AUD.cif#model=10,50345424893401,101000000000000,1573312415799,3156250000000,1,145914,-177757,514358,99998413,40166,226867,100805

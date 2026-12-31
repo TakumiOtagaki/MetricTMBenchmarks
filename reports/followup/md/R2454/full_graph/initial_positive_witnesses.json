@@ -1,0 +1,9 @@
+{
+  "verified_positive": 7067,
+  "proposal_methods": {
+    "pairwise": 7067
+  },
+  "least_pose_floor": 17600096332655,
+  "denominator": 22000000000000,
+  "process_cpu_s": 0.624468143
+}

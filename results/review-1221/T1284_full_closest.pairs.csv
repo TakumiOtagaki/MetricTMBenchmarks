@@ -1,0 +1,3 @@
+metric,i,j,model_i,model_j,lower_num,lower_den,upper_num,upper_den,possible_optimum,qx,qy,qz,qw,tx,ty,tz
+TM,524,5593,T1284_only_pdbs/afm_basic_model_3_ptm_pred_28.pdb,T1284_only_pdbs/afm_woTemplates_model_3_ptm_pred_68.pdb,23994746060093,24000000000000,687800209083941150677,687950669167187722240,1,-12225494,5439130,7251181,98835082,-254907,-546049,705936
+RMSD_squared_Angstrom2,524,5593,T1284_only_pdbs/afm_basic_model_3_ptm_pred_28.pdb,T1284_only_pdbs/afm_woTemplates_model_3_ptm_pred_68.pdb,1685677249,468750000000,431588106791,120000000000000,1,-12225603,5439081,7251366,98835058,-254929,-546026,705939

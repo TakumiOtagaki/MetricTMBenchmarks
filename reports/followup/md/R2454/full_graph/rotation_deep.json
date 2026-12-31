@@ -1,0 +1,18 @@
+{
+  "pairs": 139857,
+  "certified_negative": 89472,
+  "remaining": 50385,
+  "visited_rotation_cells": 398118168,
+  "sum_of_max_depth": 1645536,
+  "clipped_packed": 256957817,
+  "clipped_best_site_bin": 91180604,
+  "clipped_best_site_box": 0,
+  "nodes": 10000,
+  "rotation_depth": 14,
+  "translation_depth": 0,
+  "kernel_elapsed_s": 990.7610678845085,
+  "wall_s": 1012.974707946647,
+  "process_cpu_s": 556.0998734069999,
+  "flat_sha256": "b28577e54412ab14f0c3c0080a9f819bdb910284c18ceb7853abb1a63d0c989f",
+  "states_sha256": "6f989c5f590211f05d13c850a1c0d76693b4a851a8466de926ab7640a14f080e"
+}

@@ -1,0 +1,25 @@
+{
+  "models": 9045,
+  "pairs": 40901490,
+  "negative": 40894423,
+  "open": 0,
+  "positive": 7067,
+  "positive_graph_maximum": 7,
+  "possible_graph_maximum_lower": 7,
+  "possible_graph_maximum_upper": 7,
+  "positive_maximum_group_count": 3,
+  "possible_groups_at_positive_maximum": 3,
+  "possible_group_list_truncated": false,
+  "positive_graph_components": 5800,
+  "positive_graph_singletons": 5569,
+  "positive_graph_biggest_component": 2921,
+  "edges_in_biggest": 6737,
+  "all_pairs_in_biggest": 4264660,
+  "core_known_maxima": [
+    487,
+    5669,
+    7514,
+    7931
+  ],
+  "state_sha256": "f5b7065b9486bef38b76e4b103cc9a9267d13ef9180b6334b4217e9d75a15f63"
+}

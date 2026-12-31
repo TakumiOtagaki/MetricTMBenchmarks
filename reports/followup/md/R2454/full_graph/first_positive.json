@@ -1,0 +1,20 @@
+{
+  "graph": "positive",
+  "edges": 7067,
+  "attained": 7,
+  "rigorous_graph_upper": 7,
+  "nodes": 6,
+  "root_coloring_upper": 7,
+  "node_limit": 50000,
+  "members": [
+    487,
+    3492,
+    4724,
+    5669,
+    7514,
+    7931,
+    8057
+  ],
+  "open_inside": 0,
+  "total_seconds": 0.12423366913571954
+}

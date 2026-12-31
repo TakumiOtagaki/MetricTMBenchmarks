@@ -1,0 +1,1 @@
+New sweeps closed on 2026-12-07 at 23:17 JST. The paper snapshot includes only the evidence named in the final input manifest. Reproduce additional work in a new directory.

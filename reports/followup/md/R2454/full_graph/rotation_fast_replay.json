@@ -1,0 +1,12 @@
+{
+  "source_models": 9045,
+  "source_grid_sha256": "0b8413a33130c2d61433a3f88b4679845d9897bd64068b49d6507dcb646d7f76",
+  "total_reported_cuts": 308383,
+  "replayed_cuts": 308383,
+  "known_feasible_controls": 0,
+  "nodes": 110482780,
+  "decision_stats_sha256": "d2a4398f93bd22db673ea92865480f24148b190f41ef32d7424cdff91d5705b3",
+  "integer_root_and_rodrigues": true,
+  "process_cpu_s": 114.176853611,
+  "wall_s": 281.45997973997146
+}

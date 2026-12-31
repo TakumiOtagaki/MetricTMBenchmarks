@@ -1,0 +1,10 @@
+{
+  "requested": 49253,
+  "replayed": 49253,
+  "open": 0,
+  "needed_coordinate_rounding": 8,
+  "score_nodes": 3709533,
+  "grid_units_per_angstrom": 1000000,
+  "grid_sha256": "c5f1f429d55c269a3160fe37eea17a7f754c0997d821b346cafd6beb4da16763",
+  "process_cpu_s": 639.337412374
+}

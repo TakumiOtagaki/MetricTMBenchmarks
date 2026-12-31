@@ -1,0 +1,28 @@
+{
+  "graph": "possible",
+  "edges": 144292,
+  "attained": 15,
+  "rigorous_graph_upper": 15,
+  "nodes": 1229,
+  "root_coloring_upper": 18,
+  "node_limit": 100000,
+  "members": [
+    228,
+    443,
+    3066,
+    4587,
+    4895,
+    5086,
+    5136,
+    5335,
+    6022,
+    6666,
+    6810,
+    7192,
+    7225,
+    7654,
+    7869
+  ],
+  "open_inside": 81,
+  "total_seconds": 0.6910745576024055
+}

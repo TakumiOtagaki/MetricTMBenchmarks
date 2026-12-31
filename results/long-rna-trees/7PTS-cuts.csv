@@ -1,0 +1,4 @@
+target,scored_sites,models,tau_percent,pairs,excluded,groups,singleton_groups,largest,within_pairs,pivot_accepted,pivot_accepted_within
+7PTS,558,152,60,11476,4782,93,54,5,86,5,4
+7PTS,558,152,70,11476,10896,121,96,4,39,2,2
+7PTS,558,152,80,11476,11335,142,133,3,11,0,0

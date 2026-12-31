@@ -1,0 +1,11 @@
+{
+  "cutoff": "91/100",
+  "models": 9045,
+  "pairs": 40901490,
+  "fixed_survivors": 118716,
+  "fractional_survivors": 452,
+  "accepted": 1,
+  "unresolved": 0,
+  "source_sha256": "aaa9296918ccf7f04dc289367f0020d7f1c72cb2c9fc472b610bc2ef94f59685",
+  "process_cpu_s": 25.080659825999998
+}

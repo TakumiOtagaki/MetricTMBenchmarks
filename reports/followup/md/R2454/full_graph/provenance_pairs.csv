@@ -1,0 +1,4 @@
+sampling_relation,all_pairs,positive,open,fraction_lower,fraction_upper
+same configuration and seed,18090,7,0,0.0003869541182974019,0.0003869541182974019
+"same configuration, different seed",4522500,885,0,0.00019568822553897182,0.00019568822553897182
+different configuration,36360900,6175,0,0.00016982527935227126,0.00016982527935227126

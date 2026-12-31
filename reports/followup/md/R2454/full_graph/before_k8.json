@@ -1,0 +1,36 @@
+{
+  "negative": 40851462,
+  "open": 42961,
+  "positive": 7067,
+  "sha256": "e5acaf5d2e6cdd4f867f572eac1acf60538bf37bfefd925affb1c9b74a127a97",
+  "stages": [
+    [
+      "weight_curvature_R2454_deep_all.csv",
+      4606,
+      "",
+      4475,
+      0
+    ],
+    [
+      "adaptive_cuts.csv",
+      5188,
+      "",
+      1830,
+      0
+    ],
+    [
+      "clique_hitting_cuts.csv",
+      1608,
+      "",
+      1044,
+      0
+    ],
+    [
+      "weight_residual_cover.csv",
+      76,
+      "",
+      75,
+      0
+    ]
+  ]
+}

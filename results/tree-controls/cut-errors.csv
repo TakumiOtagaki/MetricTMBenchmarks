@@ -1,0 +1,16 @@
+target,method,minimum_disagreeing_pairs,maximum_disagreeing_pairs
+7PTK,Kabsch-1,0,0
+7PTK,Kabsch-5,0,0
+7PTK,four-pivots,4,4
+7PTL,Kabsch-1,0,0
+7PTL,Kabsch-5,0,0
+7PTL,four-pivots,4,4
+7PTQ,Kabsch-1,0,0
+7PTQ,Kabsch-5,0,0
+7PTQ,four-pivots,14,14
+7PTS,Kabsch-1,0,0
+7PTS,Kabsch-5,0,0
+7PTS,four-pivots,11,11
+7QDU,Kabsch-1,0,42
+7QDU,Kabsch-5,0,42
+7QDU,four-pivots,28,46

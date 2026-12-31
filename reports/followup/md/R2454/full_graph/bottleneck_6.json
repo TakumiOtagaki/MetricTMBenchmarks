@@ -1,0 +1,18 @@
+{
+  "size": 6,
+  "candidate_groups_at_080": 41,
+  "groups_not_excluded_at_upper": 0,
+  "group_witness": [
+    487,
+    5669,
+    7464,
+    7514,
+    7623,
+    7931
+  ],
+  "attainable_score_floor12": 810270914675,
+  "strict_upper": "81039/100000",
+  "attempted_threshold": "81039/100000",
+  "edge_threshold_queries": 16,
+  "elapsed_cpu_s": 2.988925118
+}

@@ -1,0 +1,4 @@
+target,scored_sites,models,tau_percent,pairs,excluded,groups,singleton_groups,largest,within_pairs,pivot_accepted,pivot_accepted_within
+RNA3DB-2915,2774,48,80,1128,0,1,0,48,1128,1128,1128
+RNA3DB-2915,2774,48,95,1128,0,1,0,48,1128,1128,1128
+RNA3DB-2915,2774,48,99,1128,0,2,0,44,952,1016,902

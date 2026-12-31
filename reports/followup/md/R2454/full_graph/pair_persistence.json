@@ -1,0 +1,17 @@
+{
+  "size": 2,
+  "feasible_edges_at_080": 7067,
+  "winner_members": [
+    4303,
+    4694
+  ],
+  "attained_floor12": 911310144146,
+  "strict_upper": "503857/552893",
+  "independent_exact_rigid_upper": "182263/200000",
+  "other_edges_strict_upper": "91/100",
+  "score_space_cuts": 7066,
+  "rigid_cuts": 0,
+  "additional_open_edges": [],
+  "last_pair_cut": "exact stationary pose cover",
+  "cpu_s": 6.769617407
+}

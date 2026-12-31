@@ -1,0 +1,2 @@
+model_i,model_j,replayed_initial_lower,improved_lower_floor12,upper_strict,grid_units,qx,qy,qz,qw,tx,ty,tz,translation_den,rotations,translations
+4303,4694,911213235692,911310144146,182263/200000,400000,-433267644,442918855,-241121973,746968694,-1148763897,-964230837,373136353,1000000000,11977,1815686

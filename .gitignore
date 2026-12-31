@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.so
+.venv/
+.pytest_cache/
+.full42-run/
+figures/
+work/
+*.time
+*.log

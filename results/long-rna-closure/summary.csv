@@ -1,0 +1,6 @@
+target,all_pairs,prior_accept,prior_reject,prior_open,new_accept,rotation_reject,extra_cover_reject,extra_stationary_reject,stationary_reject_among_rotation_survivors,open_after_rotation_stationary,final_accept,final_reject,final_open
+7PTK,11476,4,11464,8,0,8,0,0,0,0,4,11472,0
+7PTL,11476,4,11464,8,0,8,0,0,0,0,4,11472,0
+7PTQ,11476,27,11382,67,0,59,0,8,8,0,27,11449,0
+7PTS,11476,12,11441,23,0,18,0,5,5,0,12,11464,0
+7QDU,11476,86,11120,270,0,230,2,38,40,0,86,11390,0
