@@ -1,5 +1,7 @@
 # MetricTMBenchmarks
 
+[![Zenodo DOI for v0.1.0](https://zenodo.org/badge/DOI/10.5281/zenodo.25857186.svg)](https://doi.org/10.5281/zenodo.25857186)
+
 Computational experiments for *MetricTM: Metric geometry and certified optimization of TM-score* by Takumi Otagaki, Sho Tsukiyama and Kengo Sato. For the user-facing API, see [MetricTM](https://github.com/TakumiOtagaki/MetricTM).
 
 See [CITATION.cff](CITATION.cff) to cite this benchmark release. The benchmark scripts and the MetricTM package have independent version numbers.
