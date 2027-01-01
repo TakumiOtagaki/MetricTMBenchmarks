@@ -2,6 +2,8 @@
 
 Computational experiments for *MetricTM: Metric geometry and certified optimization of TM-score* by Takumi Otagaki, Sho Tsukiyama and Kengo Sato. For the user-facing API, see [MetricTM](https://github.com/TakumiOtagaki/MetricTM).
 
+See [CITATION.cff](CITATION.cff) to cite this benchmark release. The benchmark scripts and the MetricTM package have independent version numbers.
+
 ## Check the manuscript counts
 
 On Linux with [uv](https://docs.astral.sh/uv/), Bash, a C++17 compiler and Boost headers, run the following in a fresh checkout. The first sync installs the pinned Python dependencies. The checks need no structural database or network connection after installation.

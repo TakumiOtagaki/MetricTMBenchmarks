@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this release when using the MetricTM benchmark scripts or results."
+type: software
+title: "MetricTMBenchmarks: Computational experiments for MetricTM"
+authors:
+  - family-names: Otagaki
+    given-names: Takumi
+  - family-names: Tsukiyama
+    given-names: Sho
+  - family-names: Sato
+    given-names: Kengo
+version: "0.1.0"
+repository-code: "https://github.com/TakumiOtagaki/MetricTMBenchmarks"
+abstract: >-
+  Code, derived measurements and verification records for the RNA and protein
+  structure comparisons in MetricTM. The scripts check archived decisions,
+  regenerate manuscript figures and support rerunning experiments from
+  separately obtained structural data.
+keywords:
+  - TM-score
+  - RNA structure
+  - protein structure
+  - benchmarking
